@@ -1,0 +1,99 @@
+# IT Help Desk System Configuration
+
+# Application Settings
+app:
+  name: "IT Help Desk System"
+  version: "1.0.0"
+  support_email: "support@company.com"
+  company_name: "Your Company"
+
+# Database Configuration
+database:
+  path: "data/helpdesk.db"
+  backup_enabled: true
+  backup_path: "data/backups/"
+
+# Ticket Settings
+tickets:
+  # Ticket Categories
+  categories:
+    - "Hardware Issue"
+    - "Software Issue"
+    - "Network Issue"
+    - "Access & Permissions"
+    - "Email Issue"
+    - "Printer Issue"
+    - "Phone/Mobile"
+    - "Other"
+  
+  # Priority Levels
+  priorities:
+    - "Low"
+    - "Medium"
+    - "High"
+    - "Urgent"
+  
+  # Ticket Status
+  statuses:
+    - "New"
+    - "Open"
+    - "In Progress"
+    - "Pending User"
+    - "Resolved"
+    - "Closed"
+  
+  # SLA (Service Level Agreement) in hours
+  sla:
+    urgent: 4
+    high: 8
+    medium: 24
+    low: 72
+  
+  # Auto-close tickets after resolution (days)
+  auto_close_days: 3
+
+# User Roles
+roles:
+  - "End User"
+  - "Technician"
+  - "Administrator"
+
+# Email Notifications
+notifications:
+  enabled: false
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  from_email: "helpdesk@company.com"
+  
+  # Notification triggers
+  triggers:
+    ticket_created: true
+    ticket_updated: true
+    ticket_resolved: true
+    ticket_closed: false
+
+# Knowledge Base
+knowledge_base:
+  categories:
+    - "Hardware Troubleshooting"
+    - "Software Guides"
+    - "Network Issues"
+    - "Account & Access"
+    - "FAQ"
+    - "Best Practices"
+  
+  # Require approval before publishing
+  approval_required: false
+
+# Dashboard Settings
+dashboard:
+  refresh_interval: 30  # seconds
+  items_per_page: 20
+  chart_theme: "plotly"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/helpdesk.log"
+  max_size_mb: 10
+  backup_count: 5

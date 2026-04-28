@@ -1,0 +1,14 @@
+# Core dependencies for IT Help Desk System
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.17.0
+
+# Configuration
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Date and time
+python-dateutil>=2.8.2
+
+# Data validation
+email-validator>=2.0.0
